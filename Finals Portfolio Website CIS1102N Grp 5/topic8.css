@@ -1,0 +1,120 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title8{
+    font-size: 50px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav8{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.purpose_and_type{
+    width:  400px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 50px;
+    padding-bottom: 100px;
+}
+.purpose_and_type h2{
+    color: #1315aa;
+}
+.purpose_and_type b{
+    color: #1315aa;
+}
+.contribution{
+    width:  400px;
+    height: 650px;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    padding-bottom: 100px;
+    margin-top: 185px;
+}
+.contribution h2{
+    color: #1315aa;
+}
+.contribution b{
+    color: #1315aa;
+}
+.besides{
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+    justify-content: center;
+}
+.examples{
+    background-color: #4244b9;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    height: stretch;
+    width: 1000px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+}
+.examples h2{
+    color: white;
+}
+.examples h3{
+    color: white;
+}
+.examples p{
+    color: white;
+}
+.examples b{
+    color: white;
+}
+.essay{
+    background-color: #d4d9f0;
+    width: 1000px;
+    height: stretch;
+    display: flex;
+    flex-direction: column;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    padding: 40px;
+    margin-bottom: 100px;
+    padding-bottom: 100px;
+}
+.essaycontainer{
+    display: flex;
+    justify-content: center;
+}
+.essay h2{
+    color: #1315aa;
+    font-size: 40px;
+}

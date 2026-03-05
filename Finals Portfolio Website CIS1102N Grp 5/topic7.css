@@ -1,0 +1,101 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title7{
+    font-size: 50px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav7{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.ipos_cycle{
+    margin: 0 auto;
+    width:  1000px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+}
+.ipos_cycle h2{
+    color:#1315aa;
+}
+.internal_external{
+    background-color: #4244b9;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    margin: 0 auto;
+    flex-direction: column;
+    height: stretch;
+    width: 1000px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+}
+.internal_external h2{
+    color: white;
+}
+.internal_external p{
+    color: white;
+}
+.essay{
+    background-color: #6073ce;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    height: stretch;
+    width: 1000px;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 130px;
+    padding-left: 50px;
+    padding-right: 50px;
+    align-items: center;
+}
+.ipos_illustration{
+    width: 900px;
+    height: 500px;
+    border: 10px solid #3d3d76;
+    border-radius: 40px;
+}
+.essay h2{
+    color: white;
+    text-align: center;
+    font-size: 40px;
+}
+.essay p{
+    color: white;
+}
+.essay_container{
+    display: flex;
+    justify-content: center;
+}

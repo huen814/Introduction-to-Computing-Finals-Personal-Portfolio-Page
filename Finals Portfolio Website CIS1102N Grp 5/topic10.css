@@ -1,0 +1,124 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title10{
+    font-size: 40px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+    width: 1000px;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav10{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.types{
+    background-color: #6073ce;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    height: stretch;
+    width: 1000px;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 130px;
+    padding-left: 50px;
+    padding-right: 50px;
+    color: white;
+}
+.vary{
+    margin: 0 auto;
+    width:  400px;
+    height: 670px;
+    background-color: #4244b9;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 50px;
+    margin-top: 185px;
+    padding-bottom: 100px;
+    margin-right: 40px;
+    color: white;
+}
+.tools{
+    margin: 0 auto;
+    width:  400px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 50px;
+    padding-bottom: 100px;
+    margin-left: 40px;
+    color: white;
+}
+.tools h2{
+    color: #1315aa;
+}
+.tools b{
+    color: #1315aa;
+}
+.tools p{
+    color: black;
+}
+.besides{
+    display: flex;
+    flex-direction: row;
+}
+.all{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.essay h2{
+    font-size: 40px;
+}
+.essay{
+    background-color: #6073ce;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    height: stretch;
+    width: 1000px;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 130px;
+    padding-left: 50px;
+    padding-right: 50px;
+    color: white;
+}
+.image{
+    width: 800px;
+    height: 400px;
+    border: 10px solid #3d3d76;
+    border-radius: 40px;
+    margin: 0 auto;
+}

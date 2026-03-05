@@ -1,0 +1,103 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.computer_sciencenav{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.computer_sciencenav h1{
+    font-size: 45px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    color: white;
+    margin-left: 100px;
+}
+.computer_sciencenav a{
+    color: white;
+    margin-left: 50px;
+    align-content: center;
+    text-decoration: none;
+}
+.computer_science{
+  margin: 0 auto;
+  width:  1100px;
+  height: stretch;
+  background-color: #d4d9f0;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  font-size: 18px;
+  border-radius: 40px;
+  box-shadow: 30px 20px rgb(159, 159, 185);
+  margin-bottom: 100px;
+  padding-bottom: 50px;
+}
+.back{
+  color: white;
+  text-decoration: none;
+}
+.computer_science h1{
+  color: #1315aa;
+  text-decoration: underline #1315aa 1px;
+}
+.computer_science h2{
+  color: #1315aa;
+}
+.computer_science h3{
+  color: #1315aa;
+}
+.computer_science b{
+  color: #1315aa;
+}
+.essay{
+  background-color: #4244b9;
+  padding: 20px;
+  font-size: 18px;
+  display: flex;
+  flex-direction: column;
+  height: 60px;
+  width: 1000px;
+  margin-left: 70px;
+  border-radius: 50px;
+  margin-bottom: 300px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+  position: absolute;
+  z-index: 2;
+  margin: 0 auto;
+}
+.essaycontainer{
+  position: relative;
+  display: flex;
+  justify-content: space-around;
+}
+.essay h2{
+  color: white;
+}
+.essayinner{
+  position: absolute;
+  z-index: 1;
+  background-color: #d4d9f0;
+  width: 1000px;
+  height: 560px;
+  display: flex;
+  justify-content: flex-start;
+  flex-direction: column;
+  border-radius: 50px;
+  box-shadow: 30px 20px rgb(159, 159, 185);
+  padding-top: 140px;
+}
+.essayinner p{
+  padding-left: 50px;
+  padding-right: 50px;
+}

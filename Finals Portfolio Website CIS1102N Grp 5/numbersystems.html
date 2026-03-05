@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <link rel="stylesheet" href="topic5.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?	family=Lexend:wght@100..900&display=swap" rel="stylesheet"> 
+    <meta charset="UTF-8">
+
+    <title> Concept of Number Systems</title>
+
+</head>
+<body>
+<div class="nav5">
+<a class="back" href="index.html"> Go Back</a>
+<h1 class="title5"> Concept of Number Systems </h1>
+</div>
+<div class="all">
+<div class="numbersystems">
+    <h2> What are the common number systems used in computing?</h2>
+    <div class="container">
+    <p class="description_number_systems"> - The four most common number systems used in computing are binary(base 2), octal(base 8), decimal(base 10), and hexadecimal(base<br>
+        16), Binary is fundamental when it comes to computers, decimal is used<br> 
+        for everyday calculations, octal and hexadecimal are used in web development to define colors and data representation.</p>
+    <img class="commontypes" src="numbersystems.jpg">
+    </div>
+    <p class="illustration_desc"> Illustration of the most common number <br>
+        systems used in computing</p>
+    <h2> How do conversions between binary, decimal, and hexadecimal work?</h2>
+    <p><b>Binary</b> - Base 2, using digits 0 and 1</p>
+    <p><b>Decimal</b> - Base 10, using digits 0 to 9</p>
+    <h3> Conversion</h3>
+    <p><b>Hexadecimal</b> - Base 16, using digits 0 to 9 and A to F representing values 10 to 15</p>
+    <p><b>Decimal to Binary:</b> to convert Decimal to Binary, repeatedly divide the decimal number by 2, if the number has a<br>
+        remainder of 1, then it is 1 in binary, if there is no remainder, its 0 in binary, once the number has reached its<br>
+        lowest, write from bottom to top to get the binary.</p>
+    <p><b>Binary to Decimal:</b> To convert Binary to Decimal, start from the most right binary number with 2 to the power of 0<br>
+         which is 1, continuing with the powers of 2 to the last number, and add all of them to get the decimal.</p>
+    <p><b>Binary to Hexadecimal:</b> To convert Binary to Hexadecimal, start with the right most binary number and group it<br>
+         into sets of four, each number corresponds to one hexadecimal digit, which is 1, 2, 4, 8, if the four numbers added<br>
+         together results past 9, it will start from A and the highest value being F.</p>
+    <h2> Why is the binary system essential for computers?</h2>
+    <p>-The binary system is essential for computers as it is an efficient way of storing and processing of data, binary is a<br>
+        numerical system that uses two digits, both 0 and 1, and is the basis of computers to represent data or instructions<br>
+        in a way that it is readable to the machine.</p>
+</div>
+<div class="essay">
+    <h2>The Steps to Converting a Decimal Number into Binary and Hexadecimal</h2>
+    <img src="illustration67.png">
+    <p>In this part of the webpage, it will be explained in more depth to fully understand how conversion between number systems <br>
+    works. The number we will use for conversion is decimal number 67. One of the methods to convert decimal (base 10) to binary<br>
+    (base 2) is to use division by 2, getting the remainders from dividing, and forming the binary digits from least to most in reverse.<br>
+    Hexadecimal (base 16) conversion will happen after binary.</p>
+    <p>First, we will start with decimal to binary. To convert decimal 67 to binary, divide repeatedly by 2 while keeping an eye on the<br>
+    remainders, starting with 67 / 2 = 33 remainder 1, then 33 / 2 = 16 remainder 1, then 16 / 2 = 8 remainder 0, then 8 / 2 = 4<br>
+    remainder 0, then 4 / 2 = 2 remainder 0, then 2 / 2 = 1 remainder 0, then 1 / 2 = 0 remainder 1. Reading the remainders from the<br>
+    bottom will give 1000011 in binary. This method works for any integer; continue to divide until the quotient reaches zero. Next we<br>
+    proceed to the Hexadecimal conversion, hexadecimal digits represent values from 0 to 15, mapping them to 4-bit binary groups,<br>
+    which is 1 2 4 8, this method breaks down each hex digit to it's binary equivalent by checking which placement of the sequence<br>
+    1 2 4 8 corresponds to the positional weights of the binary number, we apply this method to the binary of 67, 1000011, we start<br>
+    with the rightmost side and follow the sequence starting with 1, we get 0011 which corresponds to the sequence 1 2 4 8, next we<br>
+    move to the next 4, from what we can see, it's only 3 binary numbers, which are 100, to be able to convert it to hexadecimal, we<br>
+    add a zero add the rightmost in order to match the sequence, which is 0100, the next step is to add all the ones in each padding,<br>
+    in 0011 we only have two ones which in hexadecimal is 3, in the next, 0100, we only have one ones which is 0100, in hexadecimal<br>
+    is 4, we put those two together and we get 43, thus, the hexadecimal for 67 is 43.</p>
+    Conversion of number systems might be difficult to grasp at first, but once you get the hang of it, you will be surprised at how easy it is; all it requires is practice and finding the right method for you.</p>
+</div>
+</div>
+</body>
+</html>

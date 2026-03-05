@@ -1,0 +1,99 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title5{
+    font-size: 50px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav5{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.numbersystems{
+    background-color: #6073ce;
+    padding: 20px;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    height:  stretch;
+    width: 1000px;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 130px;
+    padding-left: 50px;
+    padding-right: 50px;
+    justify-content: center;
+}
+.numbersystems h2{
+    color: white;
+    width: 800px;
+    padding-top: 20px;
+}
+.numbersystems p{
+    color: white;
+}
+.commontypes{
+    height: 400px;
+    width: 400px;
+    border: 3px solid white;
+}
+.container{
+    display: flex;
+    gap: 50px;
+}
+.illustration_desc{
+    text-align: center;
+    display: flex;
+    justify-content: flex-end;
+    font-size: 13px;
+    margin-right: 50px;
+}
+.description_number_systems{
+    align-content: center;
+}
+.numbersystems h3{
+    color: white;
+    font-size: 25px;
+}
+.essay{
+    background-color: #d4d9f0;
+    width: 1000px;
+    height: stretch;
+    display: flex;
+    flex-direction: column;
+    border-radius: 50px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    padding: 40px;
+    margin-bottom: 100px;
+    padding-bottom: 100px;
+}
+.essay h2{
+    color: #1315aa;
+    font-size: 40px;
+}
+.all{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}

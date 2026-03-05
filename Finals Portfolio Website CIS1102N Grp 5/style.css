@@ -1,0 +1,378 @@
+body {
+  margin: 20px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;
+  animation: fadeIn 2s forwards;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.greeting {
+  color: #1315aa;
+  margin: 50px auto;
+  display: flex-start;
+  flex-direction: row;
+  align-items: horizontal;
+  background-color: #d4d9f0;
+  height: 550px;
+  max-width: 1100px;
+  min-width: 100px;
+  border-radius: 40px;
+  font-size: 37px;
+  padding-top: 50px;
+  padding-left: 20px;
+  font-weight: bold;
+  gap:50px;
+  box-shadow: 30px 20px rgb(159, 159, 185);
+}
+.introduction {
+  color: #1e2122;
+  margin: 5px;
+  font-size: 20px;
+  font-weight: normal;
+  flex: 1;
+  display:flex;
+  flex-direction:column;
+  width: 60%;
+} 
+.aboutme {
+  color: #1315aa;
+  display: flex;
+  flex-direction: column;
+  font-size: 37px;
+  font-weight: bold;
+  align-items: flex-start;
+}
+.aboutmecontent{
+  color: #1e2122;
+  margin: 5px;
+  font-size: 20px;
+  font-weight: normal;
+  display:flex;
+  flex-direction:column;
+  align-items: flex-start;
+  max-width:55%;
+}
+.content-wrapper{
+  display:flex;
+  gap: 100px;
+  align-items: flex-start;
+}
+.hi{
+  border-radius: 50%;
+  height: 300px;
+  width: 300px;
+  object-fit: cover;
+  margin-top: -110px;
+}
+.links{
+  display: flex;
+  justify-content: right;
+  gap: 10px;
+  margin-right: 90px;
+  padding-top: 30px;
+  padding-bottom: 20px;
+  box-shadow: 0px 3px;  
+}
+.portfolio_navigation{
+  color: #1315aa;
+  font-weight: bold;
+  font-size: 37px;
+  text-align: center;
+}
+.portfolio_navigation_desc{
+  color: #1315aa;
+  font-weight: bold;
+  font-size: 20px;
+  text-align: center;
+  padding-left: 25px;
+  padding-right: 25px;
+}
+.navigation{
+  display:flex;
+  gap: 60px;
+  justify-content: center;
+  display: flex;
+  text-align: center;
+  font-size: 25px;
+}
+.data_information_knowledge a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  color: #1315aa;
+  transition: transform 0.5s ease;
+}
+.data_information_knowledge:hover{
+  transform: scale(1.1);
+}
+.computer_science_discipline a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  color: #1315aa;
+  transition: transform  0.5s ease;
+}
+.computer_science_discipline:hover{
+  transform: scale(1.1);
+}
+.computer_systems a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  font-weight: bold;
+  text-decoration: none;
+  color: #1315aa;
+  transition: transform 0.5s ease;
+}
+.computer_systems:hover{
+  transform: scale(1.1);
+}
+.navigation2{
+  display:flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 30px;
+  display: flex;
+  text-align: center;
+  font-size: 25px;
+}
+.algorithm_pseudocode_flowcharting a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  font-weight: bold;
+  text-decoration: none;
+  color: #1315aa;
+  transition: transform 0.5s ease;
+}
+.algorithm_pseudocode_flowcharting:hover{
+  transform: scale(1.1);
+}
+.number_systems a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  font-weight: bold;
+  text-decoration: none;
+  color: #1315aa;
+  transition: transform 0.5s ease;
+}
+.number_systems:hover{
+  transform: scale(1.1);
+}
+.software_and_application_concepts a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  text-decoration: none;
+  color: #1315aa;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.software_and_application_concepts:hover{
+  transform: scale(1.1);
+}
+.navigation3{
+  display:flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 30px;
+  display: flex;
+  text-align: center;
+  font-size: 25px;
+}
+.computer_hardware_concepts a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.computer_hardware_concepts:hover{
+  transform: scale(1.1);
+}
+.software_application_types a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.software_application_types:hover{
+  transform: scale(1.1);
+}
+.data_and_database a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.data_and_database:hover{
+  transform: scale(1.1);
+}
+.navigation4{
+  display:flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 30px;
+  display: flex;
+  text-align: center;
+  font-size: 25px;
+}
+.computer_networks a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.computer_networks:hover{
+  transform: scale(1.1);
+}
+.code_of_ethics a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.code_of_ethics:hover{
+  transform: scale(1.1);
+}
+.html a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.html:hover{
+  transform: scale(1.1);
+}
+.navigation5{
+  display:flex;
+  gap: 50px;
+  justify-content: center;
+  margin-top: 30px;
+  display: flex;
+  text-align: center;
+  font-size: 25px;
+}
+.css a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  justify-content: center;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.css:hover{
+  transform: scale(1.1);
+}
+.future_of_computing a{
+  height: 400px;
+  width: 270px;
+  background-color: #d4d9f0;
+  border-radius: 40px;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  color: #1315aa;
+  text-decoration: none;
+  box-shadow: 10px 15px rgb(159, 159, 185);
+  transition: transform 0.5s ease;
+}
+.future_of_computing:hover{
+  transform: scale(1.1);
+}
+          

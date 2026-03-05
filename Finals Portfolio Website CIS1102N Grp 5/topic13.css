@@ -1,0 +1,105 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title13{
+    font-size: 50px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+    width: 1000px;
+    margin-right: 100px;
+    margin: 0 auto;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav13{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.image{
+    height: 350px;
+    width: 500px;
+    border: 10px solid #3d3d76;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    border-radius: 40px;
+    display: flex;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+.everything{
+    width: 700px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+}
+.everything h2{
+    color: #1315aa;
+}
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.essay_and_css{
+    margin: 0 auto;
+    width:  1100px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 100px;
+    padding-bottom: 50px;
+}
+.essay_and_css h2{
+    color: #1315aa;
+    text-align: center;
+    font-size: 40px;
+}
+.css_website{
+    width: 540px;
+    height: 250px;
+    border: 10px solid #3d3d76;
+    border-radius: 70px;
+    margin-top: 50px;
+}
+.besides{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+.video{
+    border: 10px solid #3d3d76;
+    border-radius: 70px;
+    object-fit: cover;
+}
+.essay_text{
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 25px;
+}

@@ -1,0 +1,70 @@
+body{
+  margin: 0px;
+  padding: 0px;
+  background-color: rgba(255, 255, 255, 0.467);
+  font-family: 'Lexend',sans-serif;   
+}
+.title9{
+    font-size: 40px;
+    text-align: center;
+    height: 150px;
+    margin: 0 auto;
+    align-content: center;
+    align-items: center;
+    color: white;
+    width: 1000px;
+}
+.back{
+    color: white;
+    margin-left: 50px;
+    width: 70px;
+    align-content: center;
+    text-decoration: none;
+}
+.nav9{
+    display: flex;
+    justify-content: space-around;
+    background-color: #4244b9;
+    margin-bottom: 50px;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.purpose_and_differ{
+    margin: 0 auto;
+    width:  900px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 50px;
+    padding-bottom: 100px;
+}
+.purpose_and_differ h2{
+    color: #1315aa;
+}
+.purpose_and_differ b{
+    color: #1315aa;
+}
+.essay{
+    margin: 0 auto;
+    width:  900px;
+    height: stretch;
+    background-color: #d4d9f0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    font-size: 18px;
+    border-radius: 40px;
+    box-shadow: 30px 20px rgb(159, 159, 185);
+    margin-bottom: 50px;
+    padding-bottom: 100px;
+}
+.essay h2{
+    font-size: 40px;
+    color: #1315aa;
+    text-align: center;
+}
